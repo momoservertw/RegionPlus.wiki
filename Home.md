@@ -2,7 +2,7 @@
 ##  Minecraft server plugin
 ***Adding more features for residence. ***
 
-![](https://imgur.com/rtucEp7.png)
+![](https://imgur.com/i6HDNw4.png)
 
 **Spigot:** [https://www.spigotmc.org/resources/playerdataplus.75169/](https://www.spigotmc.org/resources/playerdataplus.75169/)  
 
