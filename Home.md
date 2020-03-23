@@ -1,6 +1,6 @@
 # RegionPlus
 ##  Minecraft server plugin
-***Adding more features for residence. ***
+***Adding more features for residence.***
 
 ![](https://imgur.com/JtbpNGi.png)
 
