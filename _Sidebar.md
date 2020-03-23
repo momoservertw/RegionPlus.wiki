@@ -1,0 +1,11 @@
+## **Contents**
+* **[Home](https://github.com/momoservertw/RegionPlus/wiki)**
+## **Setup**
+* **[Installation](https://github.com/momoservertw/RegionPlus/wiki/Installation)**
+* **[Dependence​](https://github.com/momoservertw/RegionPlus/wiki/Dependence)**
+* **[Configuration](https://github.com/momoservertw/RegionPlus/wiki/Configuration)**
+* **[Commands](https://github.com/momoservertw/RegionPlus/wiki/Commands)**
+* **[Permissions](https://github.com/momoservertw/RegionPlus/wiki/Permissions)**
+## **Feature**
+* **[Clean](https://github.com/momoservertw/RegionPlus/wiki/Residence-Block)**
+* **[Nick](https://github.com/momoservertw/RegionPlus/wiki/Residence-Points)**
