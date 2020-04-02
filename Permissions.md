@@ -13,7 +13,9 @@ regionplus.command.version | Allows use the command - [/regionplus version](http
 regionplus.command.points | Allows use the command - [/regionplus points \<limit/used/look\>](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit) 
 regionplus.command.points.other | Allows use the command - [/regionplus points \<limit/used/look\> [player]](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit-player) 
 regionplus.bypass.* | Allows player to bypass all features.
-regionplus.bypass.points.limit | Allows player to bypass the limit of points.     
+regionplus.bypass.points.limit | Allows player to bypass the limit of points.  
+regionplus.bypass.visitor.* | Allows player to bypass all worlds of visitor limits.     
+regionplus.bypass.visitor.WORLD | Allows player to bypass the world of visitor limits.  
 regionplus.points.limit.NUMBER | Sets player's points limit.  
 ***
 ## Residence Flags
