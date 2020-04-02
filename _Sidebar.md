@@ -9,3 +9,5 @@
 ## **Feature**
 * **[Residence-Block](https://github.com/momoservertw/RegionPlus/wiki/Residence-Block)**
 * **[Residence-Points](https://github.com/momoservertw/RegionPlus/wiki/Residence-Points)**
+## **Other**
+* **[Location](https://github.com/momoservertw/RegionPlus/wiki/Location)**
