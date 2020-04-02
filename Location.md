@@ -64,6 +64,9 @@ Location:
 **R: 1000**  
 > Radius: 1000  Center: "0, 0"
 
+**"!R": 1000**  
+> Radius: outside of 1000  Center: "0, 0"
+
 **R: "1000 100 100"**
 > Radius: 1000  Center: "100, 100"
 
