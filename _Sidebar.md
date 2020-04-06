@@ -14,3 +14,4 @@
 * **[Visitor](https://github.com/momoservertw/RegionPlus/wiki/Visitor)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/RegionPlus/wiki/Location)**
+* **[PlaceHolders](https://github.com/momoservertw/RegionPlus/wiki/Placeholders)**
