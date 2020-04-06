@@ -2,9 +2,9 @@ Changing all old residence flag to new one.
 > Bypass permission: regionplus.bypass.flagedit
 ***
 **Index:**  
-- [Flag-Editor](#Flag-Editor)
+- [Residence Flag Editor](#Residence-Flag-Editor)
 ***
-## Flag-Editor
+## Residence-Flag-Editor
 ```
 Flag-Editor:
   Enable: false
