@@ -14,3 +14,4 @@
 | %points_nextlimit% | Limits for the next group of points. |
 | %points_nextbonus% | Differences between this group and the next group. |
 | %res_cost% | Money for creating new residence. |
+***
