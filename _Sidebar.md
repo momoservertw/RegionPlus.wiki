@@ -8,7 +8,7 @@
 * **[Permissions](https://github.com/momoservertw/RegionPlus/wiki/Permissions)**
 ## **Feature**
 * **[Residence](https://github.com/momoservertw/RegionPlus/wiki/Residence)**
-* **[Residence-Prevent](https://github.com/momoservertw/RegionPlus/wiki/Residence-Block)**
+* **[Residence-Prevent](https://github.com/momoservertw/RegionPlus/wiki/Residence-Prevent)**
 * **[Residence-Points](https://github.com/momoservertw/RegionPlus/wiki/Residence-Points)**
 * **[Residence-Flag-Editor](https://github.com/momoservertw/RegionPlus/wiki/Residence-Flag-Editor)**
 * **[Visitor](https://github.com/momoservertw/RegionPlus/wiki/Visitor)**
