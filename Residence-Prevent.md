@@ -1,11 +1,11 @@
 Fixed some bugs and improved the player's gaming experience.  
 ***
 **Index:**  
-- [Block](#Block)
+- [Residence Prevent](#Residence-Prevent)
 ***
-## Block
+## Residence Prevent
 ```
-Block:
+Prevent:
   Potion-Damage: true
   Painting-Destroy: true
   Item-Frame-Destroy: true
