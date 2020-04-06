@@ -1,7 +1,10 @@
 Using the block size to limit players' residence size just like GriefPrevention.  
 ***
 **Index:**  
-- [Return-XYZ](#Return-XYZ)
+- [Return-XYZ](#Return-XYZ)  
+- [Prevent](#Prevent)  
+- [Points](#Points)  
+- [Flag-Editor](#Flag-Editor)  
 ***
 ## Return-XYZ
 Return the difference money between IgnoreY "false" to "true" if you changed it.
