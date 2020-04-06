@@ -1,9 +1,9 @@
 Using the block size to limit players' residence size just like GriefPrevention.  
 ***
 **Index:**  
-- [Points](#Points)
+- [Residence Points](#Residence-Points)
 ***
-## Points
+## Residence Points
 > The residence block limit for difference groups. You can add your own groups.  
 > Permission: regionplus.points.group.GROUP  
 ```
