@@ -10,5 +10,6 @@
 * **[Residence-Block](https://github.com/momoservertw/RegionPlus/wiki/Residence-Block)**
 * **[Residence-Points](https://github.com/momoservertw/RegionPlus/wiki/Residence-Points)**
 * **[Residence-Flag-Editor](https://github.com/momoservertw/RegionPlus/wiki/Residence-Flag-Editor)**
+* **[Visitor](https://github.com/momoservertw/RegionPlus/wiki/Visitor)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/RegionPlus/wiki/Location)**
