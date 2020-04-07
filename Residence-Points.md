@@ -11,7 +11,6 @@ Points:
   Enable: false
   Select-Info: true
   Check:
-    Mode: 'XZ'
     Ignore-XYZ: true
     All-Areas:
       Enable: false
@@ -37,7 +36,6 @@ Points:
       Limit: 270,000  
 ```
 * **Check**  
-  * **Mode** - The checking mode of points. Support: XYZ, XZ  
   * **Select-Info** - Send points message when using residence select tool.  
   * **Ignore-XYZ** - It will not count the points if the residence are not infinite height. It is useful for changing residence "IgnoreY" setting 'false' to 'true'.  
 * **All-Areas**  
