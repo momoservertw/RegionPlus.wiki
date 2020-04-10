@@ -19,7 +19,7 @@ Settings:
   * **Ignore-Within-Area** - Ignore the area which is in another area.
 ***
 ## Return-XYZ
-Return the difference money between IgnoreY "false" to "true" if you changed it.
+Return the difference money between IgnoreY "false" to "true" if you has changed it.
 ```
 Return-XYZ: false
 ```
