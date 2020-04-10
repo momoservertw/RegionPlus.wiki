@@ -18,12 +18,6 @@ Flag-Editor:
       Message: true
     Bypass-Missing-Custom-Flags: true
     Check-Bypass-Permission: true
-  Max-Edit-Players:
-    Limit: 100
-    Interval: 3
-  Auto-Check:
-    Enable: false
-    Delay: 20
   Default:
     Remove:
       Enable: true
@@ -36,8 +30,6 @@ Flag-Editor:
     Remove:
       Enable: true
       Ignore-List: []
-  Permissions:
-    Remove-No-Perms: true
 ```
 * **Settings**
   * **Max-Edit-Players**
