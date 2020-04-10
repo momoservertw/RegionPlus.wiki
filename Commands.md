@@ -3,12 +3,10 @@
 - [/regionplus help](#regionplus-help)
 - [/regionplus reload](#regionplus-reload)
 - [/regionplus version](#regionplus-version)
-- [/regionplus points limit](#regionplus-points-limit)
-- [/regionplus points limit [player]](#regionplus-points-limit-player)
-- [/regionplus points used](#regionplus-points-used)
-- [/regionplus points used [player]](#regionplus-points-used-player)
-- [/regionplus points look](#regionplus-points-look)
-- [/regionplus points look [player]](#regionplus-points-look-player)
+- [/regionplus points](#regionplus-points)
+- [/regionplus points[player]](#regionplus-points-player)
+- [/regionplus flagsedit](#regionplus-flagsedit)
+- [/regionplus messageedit](#regionplus-messageedit)
 ***
 ＊<>: necessary, []: optional  
 ### /regionplus
@@ -25,27 +23,19 @@ Reloads the configuration.
 `Permission: playerdataplus.command.version`  
 Checks the plugin version and updates.
 ***
-### /regionplus points limit
+### /regionplus points
 `Permission: playerdataplus.command.points`  
-Check your points limit.
+Check the points you can use.  
 ***
-### /regionplus points limit [player]
+### /regionplus points [player]
 `Permission: playerdataplus.command.points.other`  
-Checks other player's points limit.
+Check the points he can use.  
 ***
-### /regionplus points used
-`Permission: playerdataplus.command.points`  
-Check the points you used.
+### /regionplus flagsedit
+`Permission: playerdataplus.command.flagsedit`  
+Changing all old residence flag to new one.  
 ***
-### /regionplus points used [player]
-`Permission: playerdataplus.command.points.other`  
-Check the points he has used.
-***
-### /regionplus points look
-`Permission: playerdataplus.command.points`  
-Check the remain points you can use.
-***
-### /regionplus points look [player]
-`Permission: playerdataplus.command.points.other`  
-Check the remain points he can use.
+### /regionplus messageedit
+`Permission: playerdataplus.command.messageedit`  
+Resetting all old residences' enter / leave messages to default.  
 ***
