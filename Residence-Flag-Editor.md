@@ -8,6 +8,16 @@ Changing all old residence flag to new one.
 ```
 Flag-Editor:
   Enable: false
+  Settings:
+    Auto-Check:
+      Enable: false
+      Delay: 20
+    Max-Edit-Players:
+      Limit: 30
+      Interval: 1
+      Message: true
+    Bypass-Missing-Custom-Flags: true
+    Check-Bypass-Permission: true
   Max-Edit-Players:
     Limit: 100
     Interval: 3
@@ -15,18 +25,35 @@ Flag-Editor:
     Enable: false
     Delay: 20
   Default:
-    Update: true
-    Remove-No-Perms: true
+    Remove:
+      Enable: true
+      Only-No-Perms: true
+      Ignore-List: []
+    Update:
+      Enable: true
+      Ignore-List: []
+  Permissions:
+    Remove:
+      Enable: true
+      Ignore-List: []
   Permissions:
     Remove-No-Perms: true
 ```
-* **Max-Edit-Players**
-  * **Limit** - It will delay few seconds and restart editing flags to prevent the server restart while editing flags. Set "0" to disable this feature.  
-  * **Interval** - The delay seconds of restart editing flags.
+* **Settings**
+  * **Max-Edit-Players**
+    * **Limit** - It will delay few seconds and restart editing flags to prevent the server restart while editing flags. Set "0" to disable this feature.  
+    * **Interval** - The delay seconds of restart editing flags.
+  * **Bypass-Missing-Custom-Flags** - Bypass to remove the missing custom flags.
+  * **Check-Bypass-Permission** - Bypass permission: regionplus.bypass.flagsedit
 * **Auto-Check** - Automatic check the flags when the server is starting.
-* **Default**
-  * **Update** - Add the flag that default setting does exist but the residence doesn't exist.  
-  * **Remove-No-Perms** - Remove the flag that default setting doesn't exist and the residence owner doesn't have permission to change.  
-* **Permissions**
-  * **Remove-No-Perms** - Remove the flag that the residence owner doesn't have permission to change.
+* **Default** *【Checking the "Flags.Default" in groups.yml.】*
+  * **Remove**
+    * **Enable** - Remove the flags that doesn't exist.  
+    * **Only-No-Perms** - Only remove the flags that residence owner doesn't have permission to change.  
+    * **Ignore-List** - The ignore flags list.  
+  * **Update**
+    * **Enable** - Add the flags that does exist but the residence doesn't have.  
+* **Permissions**  *【Checking the "Flags.Permission" in groups.yml.】*
+  * **Remove-No-Perms**  
+    * **Enable** - Remove the flags that the residence owner doesn't have permission to change.  
 ***
