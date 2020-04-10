@@ -18,7 +18,12 @@ regionplus.bypass.* | Allows player to bypass all features.
 regionplus.bypass.points.limit | Allows player to bypass the limit of points.  
 regionplus.bypass.visitor.* | Allows player to bypass all worlds of visitor limits.     
 regionplus.bypass.visitor.WORLD | Allows player to bypass the world of visitor limits.  
-regionplus.points.limit.NUMBER | Sets player's points limit.  
+regionplus.bypass.visitor.* | Allows player to bypass all worlds of visitor limits.     
+regionplus.bypass.flagsedit | Allows player to bypass the residence flags editor.  
+regionplus.bypass.messageedit | Allows player to bypass the residence message editor.  
+regionplus.points.group.*| Sets player's points group to highest one.  
+regionplus.points.group.GROUP| Sets player's points group.  
+
 ***
 ## Residence Flags
 This feature needs [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/).  
