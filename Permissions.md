@@ -10,8 +10,8 @@ regionplus.* | Allows use all plugin feature and bypass any clean.
 regionplus.command.* | Allows use all [commands](https://github.com/momoservertw/RegionPlus/wiki/Commands).  
 regionplus.command.reload | Allows use the command - [/regionplus reload](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-reload)  
 regionplus.command.version | Allows use the command - [/regionplus version](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-version)  
-regionplus.command.points | Allows use the command - [/regionplus points \<limit/used/look\>](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit) 
-regionplus.command.points.other | Allows use the command - [/regionplus points \<limit/used/look\> [player]](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit-player) 
+regionplus.command.points | Allows use the command - [/regionplus points](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit) 
+regionplus.command.points.other | Allows use the command - [/regionplus points [player]](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit-player) 
 regionplus.command.flagsedit| Allows use the command - [/regionplus flagsedit](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-flagsedit)  
 regionplus.command.messageedit| Allows use the command - [/regionplus messageedit](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-messageedit)  
 regionplus.bypass.* | Allows player to bypass all features.
