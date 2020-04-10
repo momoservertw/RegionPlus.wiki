@@ -1,10 +1,22 @@
 Using the block size to limit players' residence size just like GriefPrevention.  
 ***
 **Index:**  
+- [Settings](#Settings)  
 - [Return-XYZ](#Return-XYZ)  
 - [Prevent](#Prevent)  
 - [Points](#Points)  
 - [Flag-Editor](#Flag-Editor)  
+***
+## Settings
+```
+Settings:
+  All-Areas:
+    Enable: false
+    Ignore-Within-Area: false
+```
+* **All-Areas**
+  * **Enable** - You can set the "MaxAreasPerResidence: 0" in residence groups.yml  to prevent players creating multiple areas. And only use subzone to allow players to set different residence permissions.
+  * **Ignore-Within-Area** - Ignore the area which is in another area.
 ***
 ## Return-XYZ
 Return the difference money between IgnoreY "false" to "true" if you changed it.
