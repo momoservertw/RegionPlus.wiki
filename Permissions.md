@@ -12,6 +12,8 @@ regionplus.command.reload | Allows use the command - [/regionplus reload](https:
 regionplus.command.version | Allows use the command - [/regionplus version](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-version)  
 regionplus.command.points | Allows use the command - [/regionplus points \<limit/used/look\>](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit) 
 regionplus.command.points.other | Allows use the command - [/regionplus points \<limit/used/look\> [player]](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-points-limit-player) 
+regionplus.command.flagsedit| Allows use the command - [/regionplus flagsedit](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-flagsedit)  
+regionplus.command.messageedit| Allows use the command - [/regionplus messageedit](https://github.com/momoservertw/RegionPlus/wiki/Commands#regionplus-messageedit)  
 regionplus.bypass.* | Allows player to bypass all features.
 regionplus.bypass.points.limit | Allows player to bypass the limit of points.  
 regionplus.bypass.visitor.* | Allows player to bypass all worlds of visitor limits.     
