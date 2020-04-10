@@ -1,5 +1,6 @@
-Changing all old residence enter / leave messages to default one.  
-If players enter the residence, it will be cool to show them the title bar.  
+Resetting all old residences' enter / leave messages to default.  
+It will be cool to show title bar when players enter residences.  
+And then you will need this feature to change old messages.  
 ```
 TitleBar Example
 Enter: "&e&lEnter &f%residence %subtitle% &6&lOwner &6%owner"
@@ -39,7 +40,7 @@ Message-Editor:
   * **Message** - Showing the editing progress.  
 * **Groups** - By default, it will only change the matching messages.  
   * **other** - This is the default group for those without custom settings. You should not remove it.  
-    * **Enter** - The old enter messages. Support multiple lines and if you set the message to "[]", it will force to reset every message.  
+    * **Enter** - The old enter messages. Support multiple lines and if you set the message to "[]", it will force to reset every messages in that group.  
     * **Leave** - The old leave messages.  
   * **default** - You can custom messages for difference groups.  
 ***
