@@ -1,0 +1,45 @@
+Changing all old residence enter / leave messages to default one.  
+If players enter the residence, it will be cool to show them the title bar.  
+```
+TitleBar Example
+Enter: "&e&lEnter &f%residence %subtitle% &6&lOwner &6%owner"
+Leave: "&7Left..."
+```
+> Bypass permission: regionplus.bypass.messageedit
+***
+**Index:**  
+- [Residence Message Editor](#Residence-Message-Editor)
+***
+## Residence-Message-Editor
+```
+Message-Editor:
+  Enable: false
+  Settings:
+    Check-Bypass-Permission: true
+    Message: true
+  Groups:
+    other:
+      Enter:
+        - "Welcome %player to %residence, owned by %owner."
+      Leave:
+        - "Now leaving %residence."
+    default:
+      Enter:
+        - "Welcome %player to %residence, owned by %owner."
+      Leave:
+        - "Now leaving %residence."
+    vip:
+      Enter:
+        - "Welcome %player to %residence, owned by %owner."
+      Leave:
+        - "Now leaving %residence."
+```
+* **Settings**  
+  * **Check-Bypass-Permission** - Bypass permission: regionplus.bypass.messageedit  
+  * **Message** - Showing the editing progress.  
+* **Groups** - By default, it will only change the matching messages.  
+  * **other** - This is the default group for those without custom settings. You should not remove it.  
+    * **Enter** - The old enter messages. Support multiple lines and if you set the message to "[]", it will force to reset every message.  
+    * **Leave** - The old leave messages.  
+  * **default** - You can custom messages for difference groups.  
+***
