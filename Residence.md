@@ -2,8 +2,8 @@ Adding more features for [Residence](https://www.spigotmc.org/resources/residenc
 ***
 **Index:**  
 - [Settings](#Settings)  
-- [Custom Flags](#Custom-Flags)  
 - [Prevent](#Prevent)  
+- [Custom Flags](#Custom-Flags)  
 - [Points](#Points)  
 - [IgnoreY Changed](#IgnoreY-Changed)  
 - [Flag Editor](#Flag-Editor)  
@@ -19,21 +19,6 @@ Settings:
 * **All-Areas**
   * **Enable** - You can set the "MaxAreasPerResidence: 0" in residence groups.yml  to prevent players creating multiple areas. And only use subzone to allow players to set different residence permissions.
   * **Ignore-Within-Area** - Ignore the area which is in another area.
-***
-## Custom Flags
-Adding more flags for residence.
-```
-Custom-Flags:
-  SurvivalMechanics:
-    Climb: true
-    Crawl: true
-    Mobkick: true
-    Roofhang: true
-    Slide: true
-    Swim: true
-    Wallkick: true
-```
-* **SurvivalMechanics** - Toggle the features of [SurvivalMechanics](https://www.spigotmc.org/resources/%E2%96%91-survivalmechanics-%E2%96%91-1-9-x-1-16-x-%E2%96%91.26156/).
 ***
 ## Prevent
 Fixed some bugs and improved the player's gaming experience.  
@@ -55,15 +40,20 @@ Prevent:
 * **Enderman-Pickup-Block** - Prevent enderman pickup blocks in the residence without "build" flag.  
 * **Block-Damage** - Prevent block damage from explosion in the residence without "tnt" flag.  
 ***
-## IgnoreY Changed
-Avoid the bugs after you changed the option"IgnoreY" false to true in Residence config.yml.
+## Custom Flags
+Adding more flags for residence.
 ```
-IgnoreY-Changed:
-  Return: false
-  Expand: false
+Custom-Flags:
+  SurvivalMechanics:
+    Climb: true
+    Crawl: true
+    Mobkick: true
+    Roofhang: true
+    Slide: true
+    Swim: true
+    Wallkick: true
 ```
-* **Return** - Return the correct money when removing a residence which doesn't ignore-Y.
-* **Expand** - Allow expanding residence which doesn't ignore-Y.
+* **SurvivalMechanics** - Toggle the features of [SurvivalMechanics](https://www.spigotmc.org/resources/%E2%96%91-survivalmechanics-%E2%96%91-1-9-x-1-16-x-%E2%96%91.26156/).
 ***
 ## Points
 Using the block size to limit players' residence size just like GriefPrevention.  
@@ -106,6 +96,16 @@ Points:
   * **Default** - The default group. You shouldn't remove it.  
     * **Display** - The placeholder of "%points_group%" in message.  
     * **Limit** - The number of block limit.  
+***
+## IgnoreY Changed
+Avoid the bugs after you changed the option"IgnoreY" false to true in Residence config.yml.
+```
+IgnoreY-Changed:
+  Return: false
+  Expand: false
+```
+* **Return** - Return the correct money when removing a residence which doesn't ignore-Y.
+* **Expand** - Allow expanding residence which doesn't ignore-Y.
 ***
 ## Flag Editor
 Changing all old residence flag to new one.  
