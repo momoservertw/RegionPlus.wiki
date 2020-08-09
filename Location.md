@@ -1,75 +1,92 @@
 To specify some locations. Support radius and comparison operators.
 ***
 **Index:**  
-- [World list example](#World-list-example)
-- [Advance example](#World-list-example)
+- [World list Example](#World-list-Example)
+- [Area Example](#Area-Example)
 - [Coordinate Format](#Coordinate-Format)
 - [Range Format](#Range-Format)
 ***
-## World list example
+## World list Example
 ```
 Location:
   - world
   - world_nether
   - world_the_end
 ```
-## Advance example
+| World Type | Description |  
+| --- | --- |  
+| WORLD_NAME | The world name. |  
+| global | All worlds. |
+| Custom-Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
+***
+## Area Example
 ```
 Location:
-  world:
-    X: 1000
-    Y: ">= 80"
-    Z: "-1000 ~ 1000"
-  world_nether:
-    "!X": 1000
-    "!Z": 1000
-  world_the_end:
-    R: 1000
-  world_custom: []
+　Normal:
+    Worlds:
+      - world
+    Area:
+      X: 1000
+      Z: 1000
+      Y: ">= 80"
+　Nether:
+    Worlds:
+      - world_nether
+    Area:
+      S: 1000
+      Y: ">= 80"
+　End:
+    Worlds:
+      - world_the_end
+    Area:
+      "!R": 1000
+  Other:
+    Worlds:
+      - world_custom
 ```
+* **world** - X: ±1000, Z: ±1000, Y: ≥80  
+* **world_nether** - the radius (squared) of "1000" blocks and Y: ≥80 (As same as "world")  
+* **world_the_end** - Outside 【the radius (round) of "1000" blocks】.  
+* **world_custom** - In the world "world_custom".  
 ***
 ## **Coordinate Format**
-> By default, it will check all coordinates in config.
-> If one of them are match, it will cancel the spawn event immediately.
-> It means there has not any entity which location match X or Y or Z.
-* **X**
-* **Z**
-* **R**
+### X: 1000
+> X ➯ "-1000" to "1000".  
 
-> Adding "!" in front of any coordinate will check the opposite coordinate range.
-> For example, if X is ">= 80", it will check "< 80".
-> And you need to bracket up the coordinate if you use it.
-* **!X"**
-* **"!Y"**
-* **"!Z"**
-* **"!R"**
-* **"!XYZ"...**
+It will be succeed if all coordinate matched.  
 
-> "XZ: > 100". It means that X "> 100" or Z "> 100".
-* **XYZ**
-* **XZ**
-* **XY**
-* **YZ**
+### Y: ">= 80"
+> Y ➯ greater than or equal to "80".  
 
-## **Range format**
-**X: "1000"**
-> Location "-1000" to "1000".  
+Support operator: >, <, =, >=, <=, ==  
 
-**X: ">= 80"**
-> Support operator: >, <, =, >=, <=, ==  
+### Z: "-1000 ~ 1000"
+> Z ➯ "-1000" to "1000".  
 
-**X: "-1000 ~ 1000"**
-> Location "-1000" to "1000".  
+### "!Y": ">= 80"
+> "!Y" ➯ Under "80".  
 
-**R: 1000**  
-> Radius: 1000  Center: "0, 0"
+Adding "!" in front of any coordinate will check the opposite coordinate range.  
+For example, if "Y: >=80" is "≥80", "!Y: >= 80" will be "< 80".  
+And you need to bracket up the coordinate if you use it.  
+***
+## **Radius**
+### R: 1000
+> Radius: 1000  Center: "0, 0"  Shape: round  
 
-**"!R": 1000**  
-> Radius: outside of 1000  Center: "0, 0"
+### S: 1000
+> Radius: 1000  Center: "0, 0"  Shape: squared
 
-**R: "1000 100 100"**
+### "!R": 1000
+> outside of 1000  Center: "0, 0"  Shape: round    
+
+Adding "!" in front of any radius will check the opposite coordinate range.  
+For example, if R is "1000", "!R" will be the outside of "1000".  
+And you need to bracket up the coordinate if you use it.  
+
+### **R: "1000 100 100"**
 > Radius: 1000  Center: "100, 100"
 
-**R: "1000 100 80 100"**
+### **R: "1000 100 80 100"**
 > Radius: 1000  Center: "100, 80, 100"
 ***
