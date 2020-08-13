@@ -120,8 +120,9 @@ Flag-Editor:
       Limit: 30
       Interval: 1
       Message: true
-    Bypass-Missing-Custom-Flags: true
-    Check-Bypass-Permission: true
+    Bypass:
+      Permission: true
+      Missing-Custom-Flags: true
   Default:
     Remove:
       Enable: true
@@ -139,8 +140,9 @@ Flag-Editor:
   * **Max-Edit-Players**
     * **Limit** - It will delay few seconds and restart editing flags to prevent the server restart while editing flags. Set "0" to disable this feature.  
     * **Interval** - The delay seconds of restart editing flags.
-  * **Bypass-Missing-Custom-Flags** - Bypass to remove the missing custom flags.
-  * **Check-Bypass-Permission** - Bypass permission: regionplus.bypass.flagsedit
+  * **Bypass**
+    * **Permission** - Bypass permission: regionplus.bypass.flagsedit
+    * **Missing-Custom-Flags** - Bypass to remove the missing custom flags.
 * **Auto-Check** - Automatic check the flags when the server is starting.
 * **Default** *【Checking the "Flags.Default" in groups.yml.】*
   * **Remove**
@@ -154,9 +156,8 @@ Flag-Editor:
     * **Enable** - Remove the flags that the residence owner doesn't have permission to change.  
 ***
 ## Message Editor
-Resetting all old residences' enter / leave messages to default.  
+Resetting all old residences' enter/leave messages to default.  
 It will be cool to show title bar when players enter residences.  
-And then you will need this feature to change old messages.  
 ```
 TitleBar Example
 Enter: "&e&lEnter &f%residence %subtitle% &6&lOwner &6%owner"
@@ -167,14 +168,10 @@ Leave: "&7Left..."
 Message-Editor:
   Enable: false
   Settings:
-    Check-Bypass-Permission: true
+    Bypass
+      Permission: true
     Message: true
   Groups:
-    other:
-      Enter:
-        - "Welcome %player to %residence, owned by %owner."
-      Leave:
-        - "Now leaving %residence."
     default:
       Enter:
         - "Welcome %player to %residence, owned by %owner."
@@ -187,10 +184,11 @@ Message-Editor:
         - "Now leaving %residence."
 ```
 * **Settings**  
-  * **Check-Bypass-Permission** - Bypass permission: regionplus.bypass.messageedit  
+  * **Bypass**
+    * **Permission** - Bypass permission: regionplus.bypass.messageedit  
   * **Message** - Showing the editing progress.  
 * **Groups** - By default, it will only change the matching messages.  
-  * **other** - This is the default group for those without custom settings. You should not remove it.  
+  * **default**  
     * **Enter** - The old enter messages. Support multiple lines and if you set the message to "[]", it will force to reset every messages in that group.  
     * **Leave** - The old leave messages.  
   * **default** - You can custom messages for difference groups.  
