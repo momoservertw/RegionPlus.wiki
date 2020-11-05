@@ -8,40 +8,39 @@ Prevent general players build or kill entities outside the border.
 ## Settings
 ```
 Settings:
-  Default:
-    Ignore:
-      Has-Residence-Permissions: true
-    Prevent:
-      Create-Residence:
-        Enable: true
-        Message: true
-      Use-Items:
-        Enable: true
-        Message: true
-        Allow-Consume: true
-        Allow-Bucket: false
-        Allow-Projectile: false
-        Allow-Fishing: false
-        Allow-ItemJoin: true
-      Interact-Blocks:
-        Enable: true
-        Message: true
-        Allow-Use: false
-        Allow-Container: false
-      Interact-Entities:
-        Enable: true
-        Message: true
-        Allow-NPC: true
-      Damage-Entities:
-        Enable: true
-        Message: true
-        Allow-Player: true
-      Drop-Items:
-        Enable: true
-        Message: true
-      Pickup-Items:
-        Enable: true
-        Message: true
+  Ignore:
+     Has-Residence-Permissions: true
+  Prevent:
+    Create-Residence:
+      Enable: true
+      Message: true
+    Use-Items:
+      Enable: true
+      Message: true
+      Allow-Consume: true
+      Allow-Bucket: false
+      Allow-Projectile: false
+      Allow-Fishing: false
+      Allow-ItemJoin: true
+    Interact-Blocks:
+      Enable: true
+      Message: true
+      Allow-Use: false
+      Allow-Container: false
+    Interact-Entities:
+      Enable: true
+      Message: true
+      Allow-NPC: true
+    Damage-Entities:
+      Enable: true
+      Message: true
+      Allow-Player: true
+    Drop-Items:
+      Enable: true
+      Message: true
+    Pickup-Items:
+      Enable: true
+      Message: true
 ```
 * **Ignore**
   * **Has-Residence-Permissions** - Visitors can build or damage entities in a residence which they has permissions.
