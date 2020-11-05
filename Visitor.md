@@ -83,9 +83,10 @@ OldWorld:
       Area:
         "!R": 10000
 ```
-【Necessary】
+**【Necessary】**
 * **OldWorld** - The name of this group.
-* **Location** - Specifying the spawn locations. More information: [Location](https://github.com/momoservertw/RegionPlus/wiki/Location)  
-【Optional】  
-**Create-Residence** - The custom options for this group. More options are in [Settings](https://github.com/momoservertw/RegionPlus/wiki/Visitor#Setting).
+* **Location** - Specifying the spawn locations. More information: [Location](https://github.com/momoservertw/RegionPlus/wiki/Location) 
+ 
+**【Optional】**  
+* **Create-Residence** - The custom options for this group. More options are in [Settings](https://github.com/momoservertw/RegionPlus/wiki/Visitor#Setting).
 ***
