@@ -74,7 +74,7 @@ Settings:
 ```
 OldWorld:
   Enable: false
-  Priority: 3
+  Priority: 1
   Prevent:
     Create-Residence:
       Enable: true
