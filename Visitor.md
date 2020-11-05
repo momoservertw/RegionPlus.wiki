@@ -74,6 +74,7 @@ Settings:
 ```
 OldWorld:
   Enable: false
+  Priority: 3
   Prevent:
     Create-Residence:
       Enable: true
@@ -90,4 +91,5 @@ OldWorld:
  
 **【Optional】**  
 * **Create-Residence** - The custom options for this group. More options are in [Settings](https://github.com/momoservertw/RegionPlus/wiki/Visitor#Setting).
+* **Priority** - The priority for checking the same world. The highest group will be selected first. Default is "0".  
 ***
