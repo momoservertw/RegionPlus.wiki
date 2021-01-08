@@ -1,5 +1,5 @@
-Prevent general players build or kill entities outside the border.
-> Bypass permission: regionplus.bypass.visitor.WORLD
+Prevent players activating outside a border like visitors.
+> Bypass permission: regionplus.bypass.visitor
 ***
 **Index:**  
 - [Settings](#Settings)
@@ -7,89 +7,79 @@ Prevent general players build or kill entities outside the border.
 ***
 ## Settings
 ```
-Settings:
-  Ignore:
-     Has-Residence-Permissions: true
-  Prevent:
-    Create-Residence:
+Visitor:
+  Enable: false
+  Settings:
+    Residence:
       Enable: true
-      Message: true
-    Use-Items:
+      Bypass: true
+      Allow-Create: false
+      Allow-Get: false
+    Use-Item:
       Enable: true
       Message: true
       Allow-Consume: true
       Allow-Bucket: false
-      Allow-Projectile: false
       Allow-Fishing: false
+      Allow-Projectile: false
       Allow-ItemJoin: true
-    Interact-Blocks:
+    Interact-Block:
       Enable: true
       Message: true
       Allow-Use: false
       Allow-Container: false
-    Interact-Entities:
+    Interact-Entity:
       Enable: true
       Message: true
       Allow-NPC: true
-    Damage-Entities:
+    Damage-Entity:
       Enable: true
       Message: true
       Allow-Player: true
-    Drop-Items:
+    Drop-Item:
       Enable: true
       Message: true
-    Pickup-Items:
+    Pickup-Item:
       Enable: true
+      Message: false
+    Death-Drop:
       Message: true
+      Enable: true
 ```
-* **Ignore**
-  * **Has-Residence-Permissions** - Visitors can build or damage entities in a residence which they has permissions.
-* **Prevent** 
-  * **Create-Residence**
-    * **Enable** - Prevent visitors to create residences.
-    * **Message** - Send message when cancel the event.
-  * **Use-Items**
-    * **Enable** - Prevent visitors to use items.
-    * **Allow-Consume** - Allows eat foods or drink potion.
-    * **Allow-Bucket** - Allows bucket and place water or lava.
-    * **Allow-Projectile** - Allows shoot arrows or throw potions.
-    * **Allow-Fishing** -Allows fishing
-    * **Allow-ItemJoin** - Allows use custom items. Need plugin: [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)
-  * **Interact-Blocks**
-    * **Enable** - Prevent visitors to click blocks.
-    * **Allow-Use** - Allow visitors to use some blocks like doors.
-    * **Allow-Container** - Allow visitors to open containers like chest.
-  * **Interact-Entities**
-    * **Enable** - Prevent visitors to right click entities. 
-    * **Allow-NPC** - Allow visitors to right click npc.
-  * **Damage-Entities**
-    * **Enable** - Prevent visitors to damage entities.
-    * **Allow-Player** - Allow visitors to damage other players.
-  * **Drop-Items**
-    * **Enable** - Prevent visitors to drop items.
-  * **Pickup-Items**
-    * **Enable** - Prevent visitors to pickup items.
+* **Residence**
+  * **Bypass** - Allow visitor to do anything in the residences.
+  * **Allow-Create** - Allow visitor to create a new Residence.
+  * **Allow-Get**- Allow visitor to get a Residence from other players.
+* **Use-Items**
+  * **Enable** - Prevent visitors to use items.
+  * **Message** - Sending disallow message to Visitor.
+  * **Allow-Consume** - Allow eat foods or drink potion.
+  * **Allow-Bucket** - Allow bucket and place water or lava.
+  * **Allow-Projectile** - Allow visitor to use bow or potion.
+  * **Allow-Fishing** -Allow fishing
+  * **Allow-ItemJoin** - Allow visitor to use [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)'s custom items. Need plugin: 
+* **Interact-Blocks**
+  * **Enable** - Prevent visitors to click blocks.
+  * **Allow-Use** - Allow visitor to interact the Blocks like doors.
+  * **Allow-Container** - Allow visitor to interact the Blocks like chests.
+* **Interact-Entities**
+  * **Enable** - Prevent visitors to right click entities. 
+  * **Allow-NPC** - Allow visitors to right click npc.
+* **Damage-Entities**
+  * **Enable** - Prevent visitors to damage entities.
+  * **Allow-Player** - Allow visitor to damage other player.
+* **Drop-Items**
+  * **Enable** - Prevent visitors to drop items.
+* **Pickup-Items**
+  * **Enable** - Prevent visitors to pickup items.
+    # Prevent visitor dropping items when they died.
+* **Death-Drop**
+  * **Enable** - Prevent visitor dropping items when they died.
 ***
-## Groups
+## Location
 ```
-OldWorld:
-  Enable: false
-  Priority: 1
-  Prevent:
-    Create-Residence:
-      Enable: true
-  Location:
-    Normal:
-      Worlds:
-        - world
-      Area:
-        "!R": 10000
+Location:
+  - VisitorWorlds
 ```
-**【Necessary】**
-* **OldWorld** - The name of this group.
-* **Location** - Specifying the spawn locations. More information: [Location](https://github.com/momoservertw/RegionPlus/wiki/Location) 
- 
-**【Optional】**  
-* **Create-Residence** - The custom options for this group. More options are in [Settings](https://github.com/momoservertw/RegionPlus/wiki/Visitor#Setting).
-* **Priority** - The priority for checking the same world. The highest group will be selected first. Default is "0".  
+* **Location** - To specify areas or worlds. More information: [Location](https://github.com/momoservertw/CorePlus/wiki/Location).
 ***
