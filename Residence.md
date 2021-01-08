@@ -1,111 +1,95 @@
 Adding more features for [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-16.11480/).  
 ***
 **Index:**  
-- [Settings](#Settings)  
-- [Prevent](#Prevent)  
-- [Custom Flags](#Custom-Flags)  
-- [Points](#Points)  
-- [IgnoreY Changed](#IgnoreY-Changed)  
-- [Flag Editor](#Flag-Editor)  
-- [Message Editor](#Message-Editor)  
-***
-## Settings
-```
-Settings:
-  All-Areas:
-    Enable: false
-    Ignore-Within-Area: false
-```
-* **All-Areas**
-  * **Enable** - You can set the "MaxAreasPerResidence: 0" in residence groups.yml  to prevent players creating multiple areas. And only use subzone to allow players to set different residence permissions.
-  * **Ignore-Within-Area** - Ignore the area which is in another area.
+- [Prevent](#Prevent)
+- [SurvivalMechanics](#SurvivalMechanics)
+- [Vehicles](#Vehicles)
+- [Points](#Points)
+- [Flag Editor](#Flag-Editor)
+- [Message Editor](#Message-Editor)
 ***
 ## Prevent
 Fixed some bugs and improved the player's gaming experience.  
 ```
 Prevent:
   Potion-Damage: true
+  Zombie-Door-Destruction: true
+  Enderman-Pickup-Block: true
   Painting-Destroy: true
   Item-Frame-Destroy: true
   Armor-Stand-Destroy: true
-  Zombie-Door-Destruction: true
-  Enderman-Pickup-Block: true
+  Ender-Crystal-Destroy: true
   Block-Damage: true
 ```
-* **Potion-Damage** - Prevent potions from killing animals, monsters, and players without residence flags or enabling PVP status in the residence (requires: PvPManager).  
-* **Painting-Destroy** - Prevent entities(contains TNT) from destroying paintings in residences without "build" flag.    
-* **Item-Frame-Destroy** - Prevent entities(contains TNT) from destroying item_frames in residences without "build" flag.  
-* **Armor-Stand-Destroy** - Prevent entities(contains TNT) from destroying Armor_Stand in residences without "build" flag.  
-* **Zombie-Door-Destruction** - Prevent zombies from destroying doors in residences without "build" flag.  
-* **Enderman-Pickup-Block** - Prevent enderman pickup blocks in the residence without "build" flag.  
+* **Potion-Damage** - Prevent potions to damage animals, monsters, and players in the residence which doesn't have flags(animalkilling, mobkilling, pvp). Support: PvPManager
+* **Zombie-Door-Destruction** - Prevent Zombies from destroying doors in the residence which doesn't have "destroy" flag.
+* **Enderman-Pickup-Block** - Prevent Enderman pickup blocks in the residence which doesn't have "destroy" flag.
+* **Painting-Destroy** - Prevent entities and explosion to destroy the Paintings in the residence which doesn't have "destroy" flag.
+* **Item-Frame-Destroy** - Prevent entities and explosion to destroy the Item Frames in the residence which doesn't have "destroy" flag.
+* **Armor-Stand-Destroy** - Prevent entities and explosion to destroy the Armor Stands in the residence which doesn't have "destroy" 
+* **Ender-Crystal-Destroy** - Prevent entities and explosion to destroy the Ender Crystal in the residence which doesn't have "destroy"flag.
 * **Block-Damage** - Prevent block damage from explosion in the residence without "tnt" flag.  
 ***
-## Custom Flags
-Adding more flags for residence.
+## SurvivalMechanics
+Adding custom flags to disabled SurvivalMechanics in residences.  
+Custom Flags: `climb, crawl, mobkick, roofhang, slide, swim, wallkick`  
+> /res set Spawn climb false
 ```
-Custom-Flags:
-  SurvivalMechanics:
-    Climb: true
-    Crawl: true
-    Mobkick: true
-    Roofhang: true
-    Slide: true
-    Swim: true
-    Wallkick: true
+SurvivalMechanics:
+  Enable: true
 ```
-* **SurvivalMechanics** - Toggle the features of [SurvivalMechanics](https://www.spigotmc.org/resources/%E2%96%91-survivalmechanics-%E2%96%91-1-9-x-1-16-x-%E2%96%91.26156/).
+***
+## Vehicles
+```
+Vehicles:
+  Enable: true
+```
+| Action | Description | Residence Flag 
+| --- | --- | --- |
+| Pickup | To pickup vehicles in residences. The owner can pickup his vehicle without residence flag. | destroy
+| Place | To place vehicles in residences. | place
+| Ride | To ride vehicles in reisidences. | use
 ***
 ## Points
-Using the block size to limit players' residence size just like GriefPrevention.  
-
-> The residence block limit for difference groups. You can add your own groups.  
-> Permission: regionplus.points.group.GROUP  
+To limit the total size of player's residences.  
+The physical area may be at the same location, this feature will only check the main area size.  
+> Permission: regionplus.points.group.GROUP
 ```
 Points:
   Enable: false
-  Select-Info: true
-  Check:
-    Ignore-XYZ: true
-    All-Areas:
-      Enable: false
-      Ignore-Within-Area: false
+  Settings:
+    Select-Info: true
+    Ignore-Y-Residences: true
+    Prevent:
+      Add-Area: true
+      Multiple-Areas-Size-Change: true
   Groups:
     Default:
-      Display: "&a&lDefault"
+      Display: "Default"
       Limit: 10000
     MB:
-      Display: "&a&lMB"
+      Display: "MB"
       Limit: 14400
     VIP:
-      Display: "&b&lVIP"
+      Display: "VIP"
       Limit: 25000
     MVP:
-      Display: "&d&lMVP"
+      Display: "MVP"
       Limit: 115200
     GOD:
-      Display: "&e&lGOD"
-      Limit: 270,000  
+      Display: "GOD"
+      Limit: 270000 
 ```
-* **Check**  
+* **Settings**  
   * **Select-Info** - Send points message when using residence select tool.  
-  * **Ignore-XYZ** - It will not count the points if the residence are not infinite height. It is useful for changing residence "IgnoreY" setting 'false' to 'true'.  
-* **All-Areas**  
-  * **Enable** - It will check every areas in one residence. Because of two area may in the same location, I'm not recommend using multiple areas. You can set the "MaxAreasPerResidence: 0" in residence groups.yml  to prevent players creating multiple areas. And only use subzone to allow players to set different residence permissions.  
-  * **Ignore-Within-Area** - Ignore the area which is in another area.  
+  * **Ignore-Y-Residences** - To ignore calculation of the residences which "Y" size is limited. It will disable if the selection "IgnoreY" is false.
+  * **Prevent**
+    * **Add-Area** - Prevent player creating multiple areas. It does not affect subzones.
+    * **Multiple-Areas-Size-Change** - Prevent the residence with areas to change its size.
 * **Groups**  
   * **Default** - The default group. You shouldn't remove it.  
     * **Display** - The placeholder of "%points_group%" in message.  
     * **Limit** - The number of block limit.  
-***
-## IgnoreY Changed
-Avoid the bugs after you changed the option"IgnoreY" false to true in Residence config.yml.
-```
-IgnoreY-Changed:
-  Return: false
-  Expand: false
-```
-* **Return** - Return the correct money when removing a residence which doesn't ignore-Y.
-* **Expand** - Allow expanding residence which doesn't ignore-Y.
 ***
 ## Flag Editor
 Changing all old residence flag to new one.  
