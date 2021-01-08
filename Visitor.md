@@ -3,7 +3,7 @@ Prevent players activating outside a border like visitors.
 ***
 **Index:**  
 - [Settings](#Settings)
-- [Groups](#Groups)
+- [Location](#Location)
 ***
 ## Settings
 ```
