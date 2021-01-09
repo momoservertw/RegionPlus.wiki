@@ -47,17 +47,17 @@ Visitor:
       Enable: true
 ```
 * **Residence**
-  * **Bypass** - Allow visitor to do anything in the residences.
-  * **Allow-Create** - Allow visitor to create a new Residence.
-  * **Allow-Get**- Allow visitor to get a Residence from other players.
+  * **Bypass** - Allow visitors to do anything in the residences.
+  * **Allow-Create** - Allow visitors to create a new Residence.
+  * **Allow-Get**- Allow visitors to get a Residence from other players.
 * **Use-Items**
   * **Enable** - Prevent visitors to use items.
   * **Message** - Sending disallow message to Visitor.
-  * **Allow-Consume** - Allow eat foods or drink potion.
-  * **Allow-Bucket** - Allow bucket and place water or lava.
-  * **Allow-Projectile** - Allow visitor to use bow or potion.
-  * **Allow-Fishing** -Allow fishing
-  * **Allow-ItemJoin** - Allow visitor to use [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)'s custom items. Need plugin: 
+  * **Allow-Consume** - Allow visitors to eat foods or drink potion.
+  * **Allow-Bucket** - Allow visitors to bucket and place water or lava.
+  * **Allow-Projectile** - Allow visitors to use bow or potion.
+  * **Allow-Fishing** -Allow visitors to fish.
+  * **Allow-ItemJoin** - Allow visitors to use [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/)'s custom items. Need plugin: 
 * **Interact-Blocks**
   * **Enable** - Prevent visitors to click blocks.
   * **Allow-Use** - Allow visitor to interact the Blocks like doors.
@@ -67,14 +67,14 @@ Visitor:
   * **Allow-NPC** - Allow visitors to right click npc.
 * **Damage-Entities**
   * **Enable** - Prevent visitors to damage entities.
-  * **Allow-Player** - Allow visitor to damage other player.
+  * **Allow-Player** - Allow visitors to damage other player.
 * **Drop-Items**
   * **Enable** - Prevent visitors to drop items.
 * **Pickup-Items**
   * **Enable** - Prevent visitors to pickup items.
-    # Prevent visitor dropping items when they died.
+    # Prevent visitor to drop items when they died.
 * **Death-Drop**
-  * **Enable** - Prevent visitor dropping items when they died.
+  * **Enable** - Prevent visitor to drop items when they died.
 ***
 ## Location
 ```
