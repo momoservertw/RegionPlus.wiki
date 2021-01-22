@@ -63,6 +63,7 @@ Points:
     Prevent:
       Add-Area: true
       Multiple-Areas-Size-Change: true
+      Ignore-Y-Size-Change: true
   Groups:
     Default:
       Display: "Default"
@@ -86,6 +87,7 @@ Points:
   * **Prevent**
     * **Add-Area** - Prevent player creating multiple areas. It does not affect subzones.
     * **Multiple-Areas-Size-Change** - Prevent the residence with areas to change its size.
+  * **Ignore-Y-Size-Change** - Prevent the residence with limit Y to change its size.
 * **Groups**  
   * **Default** - The default group. You shouldn't remove it.  
     * **Display** - The placeholder of "%points_group%" in message.  
