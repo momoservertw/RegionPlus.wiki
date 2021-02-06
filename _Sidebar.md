@@ -6,7 +6,7 @@
 * **[Commands](https://github.com/momoservertw/RegionPlus/wiki/Commands)**
 * **[Permissions](https://github.com/momoservertw/RegionPlus/wiki/Permissions)**
 ## **Feature**
-* **[World](https://github.com/momoservertw/RegionPlus/wiki/World)**
+* **[World Control](https://github.com/momoservertw/RegionPlus/wiki/World-Control)**
 * **[Residence](https://github.com/momoservertw/RegionPlus/wiki/Residence)**
 * **[Visitor](https://github.com/momoservertw/RegionPlus/wiki/Visitor)**
 ## **Other**
