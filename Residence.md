@@ -38,15 +38,64 @@ Custom Flags: `climb, crawl, mobkick, roofhang, slide, swim, wallkick`
 SurvivalMechanics:
   Enable: true
 ```
+### Adding GUI or Description for custom flags.
+`File: English.yml, Path: CommandHelp.SubCommands.flags.SubCommands`
+```
+SubCommands:
+  climb:
+    Translated: climb
+    Description: Allow players climb in residence.
+  crawl:
+    Translated: crawl
+    Description: Allow players crawl in residence.
+  mobkick:
+    Translated: mobkick
+    Description: Allow players mobkick in residence.
+  roofhang:
+    Translated: roofhang
+    Description: Allow players roofhang in residence.
+  slide:
+    Translated: slide
+    Description: Allow players slide in residence.
+  swim:
+    Translated: swim
+    Description: Allow players swim in residence.
+  wallkick:
+    Translated: wallkick
+    Description: Allow players wallkick in residence.
+```
+`File: flags.yml, Path: Global.FlagPermission`
+```
+FlagPermission:
+  climb: false
+  crawl: false
+  mobkick: false
+  roofhang: false
+  slide: false
+  swim: false
+  wallkick: false
+```
+`File: flags.yml, Path: Global.FlagGui`
+```
+FlagGui:
+  climb: LADDER
+  crawl: GRASS
+  mobkick: NETHERITE_BOOTS
+  roofhang: CHAIN
+  slide: PACKED_ICE
+  swim: DIAMOND_HORSE_ARMOR
+  wallkick: RABBIT_FOOT
+```
 ***
 ## Vehicles
+Controling the Vehicles in residence.  
 ```
 Vehicles:
   Enable: true
 ```
 | Action | Description | Residence Flag 
 | --- | --- | --- |
-| Pickup | To pickup vehicles in residences. The owner can pickup his vehicle without residence flag. | destroy
+| Pickup | To pickup vehicles in residences. The owner can pickup his vehicle without residence permission. | destroy
 | Place | To place vehicles in residences. | place
 | Ride | To ride vehicles in reisidences. | use
 ***
