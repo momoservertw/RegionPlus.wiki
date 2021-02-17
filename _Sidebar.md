@@ -3,7 +3,7 @@
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/RegionPlus/wiki/Installation)**
 * **[Dependence​](https://github.com/momoservertw/RegionPlus/wiki/Dependence)**
-* **[Commands & Permissions](https://github.com/momoservertw/RegionPlus/wiki/Commands_Permissions)**
+* **[Commands & Permissions](https://github.com/momoservertw/RegionPlus/wiki/Commands-&-Permissions)**
 ## **Feature**
 * **[World Control](https://github.com/momoservertw/RegionPlus/wiki/World-Control)**
 * **[Residence](https://github.com/momoservertw/RegionPlus/wiki/Residence)**
