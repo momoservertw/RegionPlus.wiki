@@ -14,6 +14,8 @@ Command | Description | Arguments | Permission
 /regionplus version | Check the plugin version and updates. | | regionplus.command.version
 /regionplus points | Check the points you can use. | | regionplus.command.points
 /regionplus points \[player\] | Check the points he can use. | | regionplus.command.points.other
+/regionplus pointslevel promote \<player\> \[level\] | To promote the points level for a player. | | regionplus.command.points.promote
+/regionplus pointslevel demote \<player\> \[level\] | To demote the points level for a player. | | regionplus.command.points.demote
 /regionplus residence returnignorey | Return the money difference if you changed the option "IgnoreY" in Residence config. | | regionplus.command.residence.returnignorey
 /regionplus residence updateflags| Resetting all old residences' missing flags or adding new one. | | regionplus.command.residence.updateflags
 /regionplus residence updatemessages | Resetting all old residences' enter/leave messages to new format. | | regionplus.command.residence.updatemessages
