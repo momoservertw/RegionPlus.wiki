@@ -1,5 +1,5 @@
 Plugin | Type
---- | ---
+:---: | :---:
 [CorePlus]() | Necessary
 [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/) | Optional
 [PvPManager](https://www.spigotmc.org/resources/pvpmanager-lite.845/) | Optional
